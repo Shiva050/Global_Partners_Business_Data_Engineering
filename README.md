@@ -48,9 +48,8 @@ flowchart LR
 
 ## Why this stack
 
-The assessment constrains the design to **AWS-native services, no external
-licenses (no Snowflake/DBT), and all logic in PySpark**. Every choice follows
-from that:
+I limited the design to **AWS services, no extra licences (so no Snowflake or
+dbt), and all logic in PySpark**. The choices follow from that:
 
 | Layer | Choice | Why |
 |---|---|---|

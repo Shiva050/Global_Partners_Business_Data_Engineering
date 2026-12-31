@@ -1,4 +1,4 @@
-"""Gold — Customer Lifetime Value, evolving daily (the assessment's primary goal).
+"""Gold — Customer Lifetime Value, evolving daily (the main metric).
 
 Grain: one row per (user_id, clv_date), **dense** from each customer's first
 order date through `as_of` — so CLV is defined for every day of their lifetime,

@@ -71,7 +71,7 @@ full history. Swapping in a real DMS/MS-CDC feed later needs **no change here**.
 
 ## `gold/customer_clv_daily.py` — daily customer CLV
 
-Daily-evolving cumulative CLV per customer (the assessment's primary goal).
+Daily-evolving cumulative CLV per customer (the main metric).
 Dense per customer from their first order to `as_of`; **month-partitioned**;
 **windowed incremental** — a late order recomputes only months `>= floor`
 (`trunc(batch_min_order_date,'month')`), seeded by the existing cumulative at

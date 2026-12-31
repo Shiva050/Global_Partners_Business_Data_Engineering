@@ -10,7 +10,7 @@
         "glue:GetJobRuns",
         "glue:BatchStopJobRun"
       ],
-      "Resource": "arn:aws:glue:us-east-1:995679261492:job/gpb-*"
+      "Resource": "arn:aws:glue:us-east-1:*:job/gpb-*"
     }
   ]
 }
